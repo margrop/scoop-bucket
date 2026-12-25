@@ -1,0 +1,28 @@
+{
+  "version": "1.7.0-beta.2",
+  "description": "Multi-platform AI service unified management tool and OpenAI-compatible API gateway",
+  "homepage": "https://github.com/margrop/Quota2API",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/margrop/Quota2API/releases/download/v1.7.0-beta.2/Quota2API-1.7.0-beta.2-x64-portable.exe#/Quota2API.exe",
+      "hash": "586d5c1c1d5999dc38baaec8a84fdba7308bffeca48b9bf5f37381787e5684ba"
+    }
+  },
+  "shortcuts": [
+    [
+      "Quota2API.exe",
+      "Quota2API"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/margrop/Quota2API"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/margrop/Quota2API/releases/download/v$version/Quota2API-$version-x64-portable.exe#/Quota2API.exe"
+      }
+    }
+  }
+}
