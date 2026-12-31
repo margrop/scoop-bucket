@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.26",
+  "version": "2026.12.31",
   "description": "AI-powered wrong notebook for managing and practicing mistakes",
   "homepage": "https://www.ponynote.com/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/margrop/wrong-notebook/releases/download/v2026.12.26/WrongNotebook-Win-Portable-2026.12.26-x64.exe#/WrongNotebook.exe",
-      "hash": "824f00b8a89c8372dcf30ba24f063bf0095aaaa92aaaa93aab66486c83cac301"
+      "url": "https://github.com/margrop/wrong-notebook/releases/download/v2026.12.31/WrongNotebook-Win-Portable-2026.12.31-x64.exe#/WrongNotebook.exe",
+      "hash": "94a83a549176a622e48113a99acf14bd395568510e9be8b6488b4e41aed9a5db"
     }
   },
   "shortcuts": [
